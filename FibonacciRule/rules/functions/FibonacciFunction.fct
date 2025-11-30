@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.rule:Function xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.rule="http://ilog.rules.studio/model/rule.ecore">
+  <name>FibonacciFunction</name>
+  <uuid>c43ca904-f296-4cd9-b5df-437895fac880</uuid>
+  <definition><![CDATA[insert new entity.FibonnaciClass(10);]]></definition>
+  <imports>import entity.FibonnaciClass;</imports>
+</ilog.rules.studio.model.rule:Function>

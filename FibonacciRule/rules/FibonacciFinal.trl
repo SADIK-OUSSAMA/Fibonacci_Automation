@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.irl:IRLRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.irl="http://ilog.rules.studio/model/irl.ecore">
+  <name>FibonacciFinal</name>
+  <uuid>439215a4-b00e-4e60-8afb-25ecd47ae384</uuid>
+  <definition><![CDATA[when {
+    g : entity.FibonnaciClass( value != null );
+    not entity.FibonnaciClass( n == (g.n + 1) );
+}
+then {
+    System.out.println("F(" + g.n + ") = " + g.value);
+}]]></definition>
+  <imports><![CDATA[import entity.FibonnaciClass;]]></imports>
+</ilog.rules.studio.model.irl:IRLRule>

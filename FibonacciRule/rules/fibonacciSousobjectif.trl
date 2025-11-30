@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.irl:IRLRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.irl="http://ilog.rules.studio/model/irl.ecore">
+  <name>fibonacciSousobjectif</name>
+  <uuid>6984b3ea-5842-4d5d-8ea2-2a3352c4003b</uuid>
+  <definition><![CDATA[when {
+    ?g  : entity.FibonnaciClass( n > 1 ; value == null );
+    ?g1 : entity.FibonnaciClass( n == (?g.n - 1) ; value != null );
+    ?g2 : entity.FibonnaciClass( n == (?g.n - 2) ; value != null );
+}
+then {
+    ?g.value = ?g1.value + ?g2.value;
+    update ?g;
+
+    
+}]]></definition>
+  <imports><![CDATA[import entity.FibonnaciClass;]]></imports>
+</ilog.rules.studio.model.irl:IRLRule>

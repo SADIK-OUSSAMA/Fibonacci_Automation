@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.irl:IRLRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.irl="http://ilog.rules.studio/model/irl.ecore">
+  <name>Fibonacci1</name>
+  <uuid>ac6b22a5-f654-4315-b3dc-22c4251ef888</uuid>
+  <definition><![CDATA[when {
+    ?g : entity.FibonnaciClass(n==1);
+}
+then {
+    ?g.value = 1L;
+    update ?g;
+}]]></definition>
+  <imports><![CDATA[import entity.FibonnaciClass;]]></imports>
+</ilog.rules.studio.model.irl:IRLRule>

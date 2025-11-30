@@ -1,0 +1,15 @@
+
+#loadGetterSetterAsProperties
+property origin "xom:/FibonacciRule//FibonacciXOM"
+property uuid "8cd6d3ae-a77b-4b32-8e7a-5eb13adbab6b"
+package entity;
+
+
+class FibonnaciClass
+{
+    boolean expanded;
+    readonly int n;
+    java.lang.Long value;
+    FibonnaciClass(int arg);
+}
+

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" xmlns:ilog.rules.studio.model.query.extractor="http://ilog.rules.studio/model/query/extractor.ecore" rulesetName="FibonacciDecision" usingRuleflow="true" ruleflowName="FibonacciFlow" targetRuleProjectName="FibonacciRule">
+  <name>FibonacciDecision</name>
+  <uuid>a0557c85-8da9-47fd-9ade-ea55989dda74</uuid>
+  <ruleflow href="../rules/FibonacciFlow.rfl#e7a44f34-3f57-4f3b-a6d6-52dc2551314e"/>
+  <extractor xsi:type="ilog.rules.studio.model.query.extractor:QueryExtractor" name="FibonacciDecision_extractor" validator="Default Validator"/>
+  <targetRuleProject href="../../FibonacciRule#659a5706-d846-40bf-b0be-84712b269781"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

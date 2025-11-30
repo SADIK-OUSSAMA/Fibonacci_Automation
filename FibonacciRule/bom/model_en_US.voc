@@ -1,0 +1,10 @@
+# Vocabulary Properties
+uuid = 15d9d13d-ed04-4824-b820-1e3f0e8d2d03
+
+# entity.FibonnaciClass
+entity.FibonnaciClass#concept.label = fibonnaci class
+entity.FibonnaciClass.expanded#phrase.action = make it {expanded} that {this} is expanded
+entity.FibonnaciClass.expanded#phrase.navigation = {this} is expanded
+entity.FibonnaciClass.n#phrase.navigation = {n} of {this}
+entity.FibonnaciClass.value#phrase.action = set the value of {this} to {value}
+entity.FibonnaciClass.value#phrase.navigation = {value} of {this}

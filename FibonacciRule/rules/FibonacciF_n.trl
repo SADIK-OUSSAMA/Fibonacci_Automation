@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.irl:IRLRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.irl="http://ilog.rules.studio/model/irl.ecore">
+  <name>FibonacciF_n</name>
+  <uuid>4f22237a-f686-4257-8844-1a69ef1dd519</uuid>
+  <definition><![CDATA[when {
+    ?g : entity.FibonnaciClass( n > 1);
+}
+then {
+    insert new entity.FibonnaciClass( ?g.n - 1 );
+    insert new entity.FibonnaciClass( ?g.n - 2 );
+
+    ?g.expanded = true;
+    update ?g;
+}]]></definition>
+  <imports><![CDATA[import entity.FibonnaciClass;]]></imports>
+</ilog.rules.studio.model.irl:IRLRule>
